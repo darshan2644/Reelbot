@@ -1,0 +1,30 @@
+# Core AI
+anthropic==0.25.0
+openai==1.30.0
+
+# Reddit scraping
+praw==7.7.1
+
+# Video editing
+moviepy==1.0.3
+
+# Dashboard UI
+streamlit==1.35.0
+
+# Scheduling
+schedule==1.2.1
+
+# Environment variables
+python-dotenv==1.0.1
+
+# HTTP requests (for APIs)
+requests==2.31.0
+
+# Data handling
+pandas==2.2.0
+
+# Testing
+pytest==8.2.0
+
+# Payments - Phase 2
+razorpay==1.4.1

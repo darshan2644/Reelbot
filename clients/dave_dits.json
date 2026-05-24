@@ -1,0 +1,67 @@
+{
+  "_comment": "=============================================================",
+  "_comment_1": "  CLIENT CONFIG — @dave_dits                                ",
+  "_comment_2": "  This file tells the entire pipeline WHO this client is.   ",
+  "_comment_3": "  Every agent reads this file before doing anything.        ",
+  "_comment_4": "=============================================================",
+
+  "client_info": {
+    "_comment": "Basic identity of this client",
+    "name": "dave_dits",
+    "instagram_handle": "@dave_dits",
+    "owner": "Your Name Here",
+    "plan": "owner",
+    "active": true
+  },
+
+  "content_settings": {
+    "_comment": "Tells the AI what kind of content to make for this page",
+    "niche": "indian college memes",
+    "audience": "18 to 24 year old Indian college students",
+    "tone": "sarcastic, funny, relatable",
+    "language": "English with Hindi slang (Hinglish)",
+    "content_type": "meme reels",
+    "avoid": [
+      "political topics",
+      "religious topics",
+      "offensive or harmful content"
+    ]
+  },
+
+  "trend_settings": {
+    "_comment": "Tells trend_scraper.py WHERE to look for trending topics",
+    "subreddits": [
+      "indianmemes",
+      "dankmemes",
+      "memes",
+      "collegememes",
+      "india"
+    ],
+    "trending_topics_count": 3,
+    "time_filter": "day"
+  },
+
+  "posting_schedule": {
+    "_comment": "Tells scheduler.py WHEN to post every day",
+    "reels_per_day": 2,
+    "post_times": [
+      "09:00",
+      "18:00"
+    ],
+    "timezone": "Asia/Kolkata"
+  },
+
+  "branding": {
+    "_comment": "Visual identity — used by video_editor.py",
+    "watermark_path": "assets/dave_dits_logo.png",
+    "font": "Montserrat",
+    "primary_color": "#FFFFFF",
+    "caption_style": "bold white text, black outline"
+  },
+
+  "api_credentials": {
+    "_comment": "All actual keys live in .env file — we only reference them here",
+    "instagram_token_key": "DAVE_DITS_IG_TOKEN",
+    "buffer_key": "BUFFER_API_KEY"
+  }
+}

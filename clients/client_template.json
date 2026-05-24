@@ -1,0 +1,39 @@
+{
+  "_comment": "Copy this file and rename it to <client_name>.json. Fill in all fields.",
+  "name": "client_name",
+  "display_name": "@client_handle",
+  "niche": "describe the client's content niche",
+  "audience": "age range + demographics",
+  "tone": "e.g. funny, motivational, educational, sarcastic",
+  "language": "e.g. English, Hindi, Hinglish",
+  "subreddits": [
+    "subreddit1",
+    "subreddit2"
+  ],
+  "post_times": ["09:00", "18:00"],
+  "watermark": "assets/client_name_logo.png",
+  "instagram_handle": "client_handle",
+  "instagram_token": "ENV:CLIENT_NAME_IG_TOKEN",
+  "instagram_account_id": "ENV:CLIENT_NAME_IG_ACCOUNT_ID",
+  "plan": "starter",
+  "video": {
+    "duration_seconds": 45,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "tts_voice": "nova",
+    "caption_font_size": 52,
+    "caption_color": "white",
+    "caption_position": "center"
+  },
+  "content": {
+    "hashtags_count": 18,
+    "script_style": "hook_build_punchline",
+    "max_caption_chars": 2000,
+    "topics_per_run": 3
+  },
+  "reddit": {
+    "post_limit": 50,
+    "min_score": 500,
+    "max_age_hours": 48
+  }
+}
