@@ -18,6 +18,7 @@ IS_PRODUCTION = APP_ENV == "production"
 # ── AI API Keys ───────────────────────────────────────────────
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
 # ── Reddit API ────────────────────────────────────────────────
 REDDIT_CLIENT_ID = os.getenv("REDDIT_CLIENT_ID")
